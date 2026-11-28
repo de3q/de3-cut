@@ -1,0 +1,6 @@
+_internal/
+source-code.zip
+__pycache__/
+*.pyc
+.venv/
+venv/

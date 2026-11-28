@@ -1,0 +1,18 @@
+# de3 cut 2.4.0 — зависимости, с которыми собрана версия.
+# Python 3.12 x64, Windows.
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.14.4
+python-multipart==0.0.34
+pywebview==6.2.1
+pythonnet==3.2.1
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+av==15.1.0
+numpy==2.5.5
+Pillow==13.0.0
+fonttools==4.68.0
+opencv-python-headless==5.1.0.95
+imageio-ffmpeg==0.8.1
+yt-dlp==2026.10.26
+websockets==17.4
