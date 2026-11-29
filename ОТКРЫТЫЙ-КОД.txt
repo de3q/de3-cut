@@ -1,0 +1,14 @@
+ОТКРЫТЫЙ КОД de3 cut 2.4.0
+=========================
+
+Исходный код лежит в папке:
+  source\
+
+С чего начать:
+  source\README-SOURCE.txt
+
+Там Python-код (de3cut\), интерфейс (web\), сборка (packaging\),
+служебные скрипты (tools\) и requirements.txt.
+
+В source нет тяжёлых python\, site-packages\, models\whisper-small,
+готовых сборок и данных пользователя — они остаются в самом приложении.
