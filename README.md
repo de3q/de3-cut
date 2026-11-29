@@ -17,7 +17,14 @@
 
 ## 🚀 Запуск
 
-1. Скачайте и распакуйте проект целиком.
+1. Для полной сборки с папкой `_internal` скачайте репозиторий через Git LFS:
+   ```powershell
+   git lfs install
+   git clone https://github.com/de3q/de3-cut.git
+   cd de3-cut
+   git lfs pull
+   ```
+   Скачивание через **Download ZIP** может оставить вместо DLL LFS-указатели и вызвать ошибку `Bad Image`.
 2. Не отделяйте папку _internal от de3 cut.exe.
 3. Запустите de3 cut.exe двойным щелчком.
 
